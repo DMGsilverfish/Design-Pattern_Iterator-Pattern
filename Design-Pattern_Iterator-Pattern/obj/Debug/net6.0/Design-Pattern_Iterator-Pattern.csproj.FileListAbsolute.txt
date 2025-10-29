@@ -1,0 +1,14 @@
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\bin\Debug\net6.0\Design-Pattern_Iterator-Pattern.exe
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\bin\Debug\net6.0\Design-Pattern_Iterator-Pattern.deps.json
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\bin\Debug\net6.0\Design-Pattern_Iterator-Pattern.runtimeconfig.json
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\bin\Debug\net6.0\Design-Pattern_Iterator-Pattern.dll
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\bin\Debug\net6.0\Design-Pattern_Iterator-Pattern.pdb
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.AssemblyInfoInputs.cache
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.AssemblyInfo.cs
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.csproj.CoreCompileInputs.cache
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.dll
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\refint\Design-Pattern_Iterator-Pattern.dll
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.pdb
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\Design-Pattern_Iterator-Pattern.genruntimeconfig.cache
+C:\NMU work\ONT402\Iterator Pattern\Design-Pattern_Iterator-Pattern\Design-Pattern_Iterator-Pattern\obj\Debug\net6.0\ref\Design-Pattern_Iterator-Pattern.dll
